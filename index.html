@@ -2,60 +2,99 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>每日商机 11 月 28 日</title>
 <style>
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html{background:#e8eaee}
+html{background:#0e1320}
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif;
-background:#f2f3f5;margin:0 auto;max-width:420px;padding:20px 16px 40px;color:#1a1a1a;
-font-size:16px;line-height:1.5;min-height:100vh;overflow-x:hidden}
-.head{margin-bottom:24px}
-.head h1{font-size:24px;margin:0 0 8px;font-weight:700;letter-spacing:-.5px}
-.head .sub{color:#8a8f99;font-size:14px}
-.city{margin:28px 0 12px;font-size:17px;font-weight:600;color:#0b57d0;display:flex;align-items:baseline;gap:8px}
-.city .n{color:#8a8f99;font-weight:400;font-size:13px}
-.card{background:#fff;border-radius:14px;padding:14px 16px;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
-.card a{color:#1a1a1a;text-decoration:none;font-size:15.5px;font-weight:500;line-height:1.45;
-display:block;width:100%;overflow-wrap:anywhere;word-break:break-word}
-.card a:active{opacity:.6}
-.meta{margin-top:8px;font-size:12.5px;color:#8a8f99;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.tag{display:inline-block;padding:2px 8px;border-radius:6px;font-size:11.5px;font-weight:500}
-.tag.hot{background:#fff0e6;color:#c7521d}
-.tag.t-gov{background:#eef3ff;color:#2a5bd7}
-.tag.t-eng{background:#e8f5ec;color:#1e7a3c}
-.tag.t-plan{background:#f3eefe;color:#6b3fc4}
-.empty{color:#8a8f99;font-size:14px;padding:8px 0}
-.foot{margin-top:36px;color:#b0b4bb;font-size:12px;text-align:center}
+margin:0;background:#f2f4f8;color:#1a1d24;font-size:16px;line-height:1.5;
+min-height:100vh;max-width:720px;margin-left:auto;margin-right:auto}
+.hero{background:linear-gradient(135deg,#0e1320 0%,#1a2a52 60%,#0e3163 100%);
+color:#fff;padding:28px 20px 22px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;
+border-radius:50%;background:radial-gradient(circle,rgba(64,158,255,.25),transparent 70%)}
+.hero h1{margin:0;font-size:26px;font-weight:700;letter-spacing:1px}
+.hero .date{margin-top:6px;font-size:13px;color:#9fb6d9}
+.stats{display:flex;gap:10px;margin-top:18px;position:relative}
+.stat{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+border-radius:10px;padding:10px 8px;text-align:center}
+.stat b{display:block;font-size:22px;font-weight:700;color:#4d9fff}
+.stat span{font-size:11px;color:#9fb6d9}
+.main{padding:16px 14px 40px}
+.city{margin:22px 0 10px;display:flex;align-items:baseline;gap:8px}
+.city h2{margin:0;font-size:18px;font-weight:700}
+.city .n{font-size:13px;color:#8a8f99}
+.group{margin:14px 0 6px;display:flex;align-items:center;gap:8px;font-size:13px;color:#5b6270;font-weight:600}
+.group .dot{width:8px;height:8px;border-radius:50%}
+.g-plan .dot{background:#7c4dff}.g-eng .dot{background:#1e9e57}.g-gov .dot{background:#3b82d9}
+.card{display:block;background:#fff;border-radius:12px;padding:14px 16px;margin-bottom:8px;
+text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(16,24,40,.04);
+border:1px solid #eef0f4;transition:transform .12s}
+.card:active{transform:scale(.985);background:#f8f9fb}
+.card .t{font-size:15.5px;font-weight:600;line-height:1.45}
+.card .m{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tag{padding:2px 8px;border-radius:5px;font-size:11px;font-weight:600}
+.tag.t-plan{background:#f0eaff;color:#5b2fc4}.tag.t-eng{background:#e6f6ec;color:#157940}
+.tag.t-gov{background:#e9f1fd;color:#2559b8}
+.tag.hot{background:#fff1e6;color:#c7521d}
+.m .area,.m .dt{font-size:12px;color:#8a8f99}
+.arrow{margin-left:auto;color:#c3c9d4;font-size:16px}
+.empty{color:#8a8f99;font-size:14px;padding:6px 2px}
+.foot{margin-top:30px;text-align:center;font-size:12px;color:#aab0bb}
+@media (min-width:768px){
+  body{box-shadow:0 0 40px rgba(0,0,0,.12)}
+  .hero{padding:38px 32px 28px}.hero h1{font-size:32px}
+  .main{padding:24px 28px 50px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .card{margin-bottom:0}
+}
 </style>
 </head>
 <body>
-<div class="head">
-<h1>每日商机</h1>
-<div class="sub">11 月 28 日 周六 · 承德 14 条 · 秦皇岛 7 条</div>
+<div class="hero">
+  <h1>每日商机</h1>
+  <div class="date">11 月 28 日 周六 · 承德 + 秦皇岛</div>
+  <div class="stats"><div class="stat"><b>1</b><span>招标计划</span></div><div class="stat"><b>2</b><span>工程招标</span></div><div class="stat"><b>18</b><span>政府采购</span></div></div>
 </div>
-<div class="city">承德<span class="n">14 条</span></div>
-<div class="card"><a href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261127/f3d59cfc-eb93-47be-b373-dbe98ede4604.html" target="_blank">平泉市公共交通有限责任公司分布式光伏及配套储能项目</a><div class="meta"><span class="tag t-eng">工程招标</span><span>平泉县</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460734.html" target="_blank">宽城满族自治县住房和城乡建设局宽城满族自治县县城周边污水管网改造提升项目监理竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>宽城</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460737.html" target="_blank">宽城满族自治县住房和城乡建设局宽城满族自治县后杨树湾片区灾后排水管网改造修复工程全过程工程咨询服务竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>宽城</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/cggg/zbggAAAA/202611/t20261127_2460704.html" target="_blank">平泉市中医院中医医共体服务能力提升项目公开招标公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>平泉</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460700.html" target="_blank">兴隆县第三中学家具、食堂设备、电子产品设备购置项目二次公开招标公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>兴隆</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_sl/cggg/zbggAAAA/202611/t20261127_2460687.html" target="_blank">承德市双滦区融媒体中心（承德市双滦广播电视台）租用办公场地竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>双滦</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460673.html" target="_blank">宽城满族自治县应急管理局防汛抗旱救援物资、装备采购项目竞争性谈判公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>宽城</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460669.html" target="_blank">宽城满族自治县水务局2026年大中型水库移民后期扶持项目（一期）实施方案编制竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>宽城</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460644.html" target="_blank">2026年居民用户一氧化碳中毒保险项目二次竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>兴隆</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd/cggg/zbggAAAS/202611/t20261127_2460640.html" target="_blank">承德市公安局反诈中心基础服务采购项目竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>市本级</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/cggg/zbggAAAA/202611/t20261127_2460582.html" target="_blank">承德县退役军人事务局2024、2026年退役士兵职业技能培训竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>承德县</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460467.html" target="_blank">河北省承德市2026年中央财政林草有害生物防治项目（兴隆县）两年服务期二次公开招标公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>兴隆</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460468.html" target="_blank">兴隆县工人文化宫灾后修缮提升工程二次竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>兴隆</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/cggg/zbggAAAA/202611/t20261127_2460456.html" target="_blank">平泉市教育和体育局教学触控一体机采购项目 公开招标公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>平泉</span><span>11-27</span></div></div>
-<div class="city">秦皇岛<span class="n">7 条</span></div>
-<div class="card"><a href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001005/003001005004/20261127/491443b5-ad43-4f74-a5a7-0053f3cfda57.html" target="_blank">河北省青龙河流域燕山山地南部生态综合治理项目作业设计(2027年)招标计划</a><div class="meta"><span class="tag t-plan">招标计划</span><span>秦皇岛市</span><span>11-27</span></div></div>
-<div class="card"><a href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261127/cd3fbae1-cbcb-45d4-8ffd-59a9c4eedc9a.html" target="_blank">秦皇岛经济技术开发区再生水设备更新工程-高压改造工程招标公告</a><div class="meta"><span class="tag t-eng">工程招标</span><span>经济开发区</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/qhd/qhd_ll/cggg/zbggAAAA/202611/t20261127_2460878.html" target="_blank">秦皇岛市卢龙县2027年大气污染防治走航监测服务项目竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>卢龙</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/qhd/qhd/cggg/zbggAAAS/202611/t20261127_2460837.html" target="_blank">中心供氧氧气供给及正压、负压等设备托管服务竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>市本级</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/qhd/qhd_fn/cggg/zbggAAAA/202611/t20261127_2460560.html" target="_blank">秦皇岛市公安局抚宁分局采购“天网工程”等项目巡检维修服务2包竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>抚宁</span><span>11-27</span></div></div>
-<div class="card"><a href="http://www.ccgp-hebei.gov.cn/qhd/qhd_fn/cggg/zbggAAAA/202611/t20261127_2460554.html" target="_blank">秦皇岛市公安局抚宁分局采购“天网工程”等项目巡检维修服务1包竞争性磋商公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>抚宁</span><span>11-27</span></div></div>
-<div class="card"><a href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001001/003001001001/20261127/5c69e509-4681-4aa5-8aa8-2e8cbaaf5640.html" target="_blank">秦皇岛市信访局办公用房租赁单一来源公告</a><div class="meta"><span class="tag t-gov">政府采购</span><span>秦皇岛市</span><span>11-27</span></div></div>
-<div class="foot">数据来源：河北省政府采购网 / 河北省公共资源交易平台</div>
-</body></html>
+<div class="main">
+<div class="city"><h2>承德</h2><span class="n">14 条</span></div>
+<div class="group g-eng"><span class="dot"></span>工程招标 · 1 条</div>
+<div class="grid">
+<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261127/f3d59cfc-eb93-47be-b373-dbe98ede4604.html" target="_blank" rel="noopener"><div class="t">平泉市公共交通有限责任公司分布式光伏及配套储能项目</div><div class="m"><span class="tag t-eng">工程招标</span><span class="area">平泉县</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+</div>
+<div class="group g-gov"><span class="dot"></span>政府采购 · 13 条</div>
+<div class="grid">
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460734.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县住房和城乡建设局宽城满族自治县县城周边污水管网改造提升项目监理竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460737.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县住房和城乡建设局宽城满族自治县后杨树湾片区灾后排水管网改造修复工程全过程工程咨询服务竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/cggg/zbggAAAA/202611/t20261127_2460704.html" target="_blank" rel="noopener"><div class="t">平泉市中医院中医医共体服务能力提升项目公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">平泉</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460700.html" target="_blank" rel="noopener"><div class="t">兴隆县第三中学家具、食堂设备、电子产品设备购置项目二次公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_sl/cggg/zbggAAAA/202611/t20261127_2460687.html" target="_blank" rel="noopener"><div class="t">承德市双滦区融媒体中心（承德市双滦广播电视台）租用办公场地竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">双滦</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460673.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县应急管理局防汛抗旱救援物资、装备采购项目竞争性谈判公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202611/t20261127_2460669.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县水务局2026年大中型水库移民后期扶持项目（一期）实施方案编制竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460644.html" target="_blank" rel="noopener"><div class="t">2026年居民用户一氧化碳中毒保险项目二次竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd/cggg/zbggAAAS/202611/t20261127_2460640.html" target="_blank" rel="noopener"><div class="t">承德市公安局反诈中心基础服务采购项目竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">市本级</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/cggg/zbggAAAA/202611/t20261127_2460582.html" target="_blank" rel="noopener"><div class="t">承德县退役军人事务局2024、2026年退役士兵职业技能培训竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">承德县</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460467.html" target="_blank" rel="noopener"><div class="t">河北省承德市2026年中央财政林草有害生物防治项目（兴隆县）两年服务期二次公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202611/t20261127_2460468.html" target="_blank" rel="noopener"><div class="t">兴隆县工人文化宫灾后修缮提升工程二次竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/cggg/zbggAAAA/202611/t20261127_2460456.html" target="_blank" rel="noopener"><div class="t">平泉市教育和体育局教学触控一体机采购项目 公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">平泉</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+</div>
+<div class="city"><h2>秦皇岛</h2><span class="n">7 条</span></div>
+<div class="group g-plan"><span class="dot"></span>招标计划 · 1 条</div>
+<div class="grid">
+<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001005/003001005004/20261127/491443b5-ad43-4f74-a5a7-0053f3cfda57.html" target="_blank" rel="noopener"><div class="t">河北省青龙河流域燕山山地南部生态综合治理项目作业设计(2027年)招标计划</div><div class="m"><span class="tag t-plan">招标计划</span><span class="area">秦皇岛市</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+</div>
+<div class="group g-eng"><span class="dot"></span>工程招标 · 1 条</div>
+<div class="grid">
+<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261127/cd3fbae1-cbcb-45d4-8ffd-59a9c4eedc9a.html" target="_blank" rel="noopener"><div class="t">秦皇岛经济技术开发区再生水设备更新工程-高压改造工程招标公告</div><div class="m"><span class="tag t-eng">工程招标</span><span class="area">经济开发区</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+</div>
+<div class="group g-gov"><span class="dot"></span>政府采购 · 5 条</div>
+<div class="grid">
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_ll/cggg/zbggAAAA/202611/t20261127_2460878.html" target="_blank" rel="noopener"><div class="t">秦皇岛市卢龙县2027年大气污染防治走航监测服务项目竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">卢龙</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd/cggg/zbggAAAS/202611/t20261127_2460837.html" target="_blank" rel="noopener"><div class="t">中心供氧氧气供给及正压、负压等设备托管服务竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">市本级</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_fn/cggg/zbggAAAA/202611/t20261127_2460560.html" target="_blank" rel="noopener"><div class="t">秦皇岛市公安局抚宁分局采购“天网工程”等项目巡检维修服务2包竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">抚宁</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_fn/cggg/zbggAAAA/202611/t20261127_2460554.html" target="_blank" rel="noopener"><div class="t">秦皇岛市公安局抚宁分局采购“天网工程”等项目巡检维修服务1包竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">抚宁</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001001/003001001001/20261127/5c69e509-4681-4aa5-8aa8-2e8cbaaf5640.html" target="_blank" rel="noopener"><div class="t">秦皇岛市信访局办公用房租赁单一来源公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">秦皇岛市</span><span class="dt">11-27</span><span class="arrow">›</span></div></a>
+</div>
+<div class="foot">数据来源：河北省政府采购网 / 河北省公共资源交易平台<br>每日 8:30 自动更新</div>
+</div></body></html>
