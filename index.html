@@ -28,6 +28,7 @@ border-radius:10px;padding:10px 8px;text-align:center}
 .group{margin:14px 0 6px;display:flex;align-items:center;gap:8px;font-size:13px;color:#5b6270;font-weight:600}
 .group .dot{width:8px;height:8px;border-radius:50%}
 .g-plan .dot{background:#7c4dff}.g-eng .dot{background:#1e9e57}.g-gov .dot{background:#3b82d9}
+.g-intent .dot{background:#8a8f99}
 .card{display:block;background:#fff;border-radius:12px;padding:14px 16px;margin-bottom:8px;
 text-decoration:none;color:inherit;box-shadow:0 1px 2px rgba(16,24,40,.04);
 border:1px solid #eef0f4;transition:transform .12s}
@@ -36,7 +37,7 @@ border:1px solid #eef0f4;transition:transform .12s}
 .card .m{margin-top:8px;display:flex;flex-wrap:wrap;align-items:center;gap:6px}
 .tag{padding:2px 8px;border-radius:5px;font-size:11px;font-weight:600}
 .tag.t-plan{background:#f0eaff;color:#5b2fc4}.tag.t-eng{background:#e6f6ec;color:#157940}
-.tag.t-gov{background:#e9f1fd;color:#2559b8}
+.tag.t-gov{background:#e9f1fd;color:#2559b8}.tag.t-intent{background:#f1f2f4;color:#5b6270}
 .tag.hot{background:#fff1e6;color:#c7521d}
 .m .area,.m .dt{font-size:12px;color:#8a8f99}
 .arrow{margin-left:auto;color:#c3c9d4;font-size:16px}
@@ -55,18 +56,33 @@ border:1px solid #eef0f4;transition:transform .12s}
 <div class="hero">
   <h1>每日商机</h1>
   <div class="date">12 月 20 日 周日 · 承德 + 秦皇岛</div>
-  <div class="stats"><div class="stat"><b>1</b><span>招标计划</span></div><div class="stat"><b>2</b><span>工程招标</span></div><div class="stat"><b>59</b><span>政府采购</span></div></div>
+  <div class="stats"><div class="stat"><b>26</b><span>采购意向</span></div><div class="stat"><b>1</b><span>招标计划</span></div><div class="stat"><b>57</b><span>政府采购</span></div></div>
 </div>
 <div class="main">
-<div class="city"><h2>承德</h2><span class="n">26 条</span></div>
-<div class="group g-eng"><span class="dot"></span>工程招标 · 2 条</div>
+<div class="city"><h2>承德</h2><span class="n">40 条</span></div>
+<div class="group g-intent"><span class="dot"></span>采购意向 · 18 条</div>
 <div class="grid">
-<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261218/5894f399-b3ff-4b4b-b753-d52fed9e5d31.html" target="_blank" rel="noopener"><div class="t">国道G233姜家店至棋盘山段改建工程施工监理</div><div class="m"><span class="tag t-eng">工程招标</span><span class="area">承德市</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
-<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001002/003001002001/20261218/1f8d82ef-67af-407b-a0f2-0de90e554191.html" target="_blank" rel="noopener"><div class="t">围场满族蒙古族自治县集中供热地下管网及热源配套更新改造项目-施工图设计招标公告</div><div class="m"><span class="tag t-eng">工程招标</span><span class="area">围场满族蒙古族自治县</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_lh/zfcgyxgg/zfcgyx/202612/t20261218_2469275.html" target="_blank" rel="noopener"><div class="t">承德市生态环境局隆化县分局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">隆化</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/zfcgyxgg/zfcgyx/202612/t20261218_2469258.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县教育和体育局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">宽城</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/zfcgyxgg/zfcgyx/202612/t20261217_2469026.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县宽城镇人民政府本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">宽城</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_wc/zfcgyxgg/zfcgyx/202612/t20261217_2468989.html" target="_blank" rel="noopener"><div class="t">围场满族蒙古族自治县林业和草原局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">围场</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/zfcgyxgg/zfcgyx/202612/t20261217_2468933.html" target="_blank" rel="noopener"><div class="t">承德县中医院2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">承德县</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_wc/zfcgyxgg/zfcgyx/202612/t20261217_2468636.html" target="_blank" rel="noopener"><div class="t">围场满族蒙古族自治县棋盘山镇本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">围场</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/zfcgyxgg/zfcgyx/202612/t20261217_2468610.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县市场监督管理局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">宽城</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_fn/zfcgyxgg/zfcgyx/202612/t20261216_2468317.html" target="_blank" rel="noopener"><div class="t">丰宁满族自治县林业和草原局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">丰宁</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_sl/zfcgyxgg/zfcgyx/202612/t20261216_2468228.html" target="_blank" rel="noopener"><div class="t">承德市生态环境局双滦区分局2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">双滦</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/zfcgyxgg/zfcgyx/202612/t20261216_2468214.html" target="_blank" rel="noopener"><div class="t">兴隆县人民政府办公室本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">兴隆</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/zfcgyxgg/zfcgyx/202612/t20261216_2468116.html" target="_blank" rel="noopener"><div class="t">平泉市人力资源和社会保障局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">平泉</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/xd_lp/zfcgyxgg/zfcgyx/202612/t20261216_2468069.html" target="_blank" rel="noopener"><div class="t">滦平县水务局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/xd_lp/zfcgyxgg/zfcgyx/202612/t20261216_2468046.html" target="_blank" rel="noopener"><div class="t">滦平县机关事务服务中心本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/xd_lp/zfcgyxgg/zfcgyx/202612/t20261215_2467568.html" target="_blank" rel="noopener"><div class="t">滦平县抗旱服务中心站2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-15</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/zfcgyxgg/zfcgyx/202612/t20261215_2467431.html" target="_blank" rel="noopener"><div class="t">承德县三家学区中心校2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">承德县</span><span class="dt">12-15</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/zfcgyxgg/zfcgyx/202612/t20261214_2467259.html" target="_blank" rel="noopener"><div class="t">兴隆县平安堡镇人民政府本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">兴隆</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_fn/zfcgyxgg/zfcgyx/202612/t20261214_2466982.html" target="_blank" rel="noopener"><div class="t">丰宁满族自治县水务局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">丰宁</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/zfcgyxgg/zfcgyx/202612/t20261214_2466973.html" target="_blank" rel="noopener"><div class="t">承德县医院2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">承德县</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
 </div>
-<div class="group g-gov"><span class="dot"></span>政府采购 · 24 条</div>
+<div class="group g-gov"><span class="dot"></span>政府采购 · 22 条</div>
 <div class="grid">
-<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001001/003001001001/20261219/5a389a7f-494d-4e52-bff2-0408b4b543a0.html" target="_blank" rel="noopener"><div class="t">承德县三家学区中心校磴上小学新建综合楼及附属设施建设项目竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">承德县</span><span class="dt">12-19</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd/cggg/zbggAAAS/202612/t20261218_2469488.html" target="_blank" rel="noopener"><div class="t">承德市退役军人事务局2027年度春节、“八一”慰问品采购项目公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">市本级</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202612/t20261218_2469334.html" target="_blank" rel="noopener"><div class="t">兴隆县第四幼儿园改造项目竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202612/t20261218_2469313.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县应急管理局森林草原消防大队装备物资运输车辆采购项目（五次）竞争性谈判公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
@@ -74,7 +90,6 @@ border:1px solid #eef0f4;transition:transform .12s}
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_pq/cggg/zbggAAAA/202612/t20261218_2469203.html" target="_blank" rel="noopener"><div class="t">平泉市教育和体育局美术器材采购项目（三次）公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">平泉</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_xl/cggg/zbggAAAA/202612/t20261218_2469175.html" target="_blank" rel="noopener"><div class="t">兴隆县2026年种植业救灾资金项目二次公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">兴隆</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/cggg/zbggAAAA/202612/t20261218_2469136.html" target="_blank" rel="noopener"><div class="t">承德县三家学区中心校磴上小学新建综合楼及附属设施建设项目竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">承德县</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
-<a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001001/003001001001/20261218/a2c06a1f-a77f-4d07-9bd8-ea3f57467582.html" target="_blank" rel="noopener"><div class="t">承德市退役军人事务局2027年度春节、“八一”慰问品采购项目公开招标</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">承德市</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_fn/cggg/zbggAAAA/202612/t20261217_2468923.html" target="_blank" rel="noopener"><div class="t">河北省丰宁满族自治县国家重点生态功能区县域生态环境质量考核（2026年度）环境监测技术服务竞争性磋商公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">丰宁</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_sl/cggg/zbggAAAA/202612/t20261217_2468747.html" target="_blank" rel="noopener"><div class="t">双滦区2027年春节装点项目公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">双滦</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_cd/cggg/zbggAAAA/202612/t20261217_2468741.html" target="_blank" rel="noopener"><div class="t">承德县集体林2026年“三北”工程林草湿荒一体化保护修复项目（10包）二次公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">承德县</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
@@ -91,7 +106,18 @@ border:1px solid #eef0f4;transition:transform .12s}
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_lh/cggg/zbggAAAA/202612/t20261214_2467036.html" target="_blank" rel="noopener"><div class="t">隆化县公路建设服务中心隆化县七茅片区农村路智慧交通项目暨交通强国试点项目公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="tag hot">重点</span><span class="area">隆化</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
 <a class="card" href="http://www.ccgp-hebei.gov.cn/cd/cd_kc/cggg/zbggAAAA/202612/t20261214_2466938.html" target="_blank" rel="noopener"><div class="t">宽城满族自治县医院临床专科能力提升项目二次公开招标公告</div><div class="m"><span class="tag t-gov">政府采购</span><span class="area">宽城</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
 </div>
-<div class="city"><h2>秦皇岛</h2><span class="n">36 条</span></div>
+<div class="city"><h2>秦皇岛</h2><span class="n">44 条</span></div>
+<div class="group g-intent"><span class="dot"></span>采购意向 · 8 条</div>
+<div class="grid">
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd/zfcgyxgg/zfcgyx/202612/t20261218_2469359.html" target="_blank" rel="noopener"><div class="t">秦皇岛市残疾人康复中心2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd/zfcgyxgg/zfcgyx/202612/t20261218_2469316.html" target="_blank" rel="noopener"><div class="t">秦皇岛市市政工程建设服务中心2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_fn/zfcgyxgg/zfcgyx/202612/t20261217_2468650.html" target="_blank" rel="noopener"><div class="t">秦皇岛市公安局抚宁分局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">抚宁</span><span class="dt">12-17</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_ll/zfcgyxgg/zfcgyx/202612/t20261216_2468161.html" target="_blank" rel="noopener"><div class="t">卢龙县人民政府办公室本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">卢龙</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_bdh/zfcgyxgg/zfcgyx/202612/t20261216_2468067.html" target="_blank" rel="noopener"><div class="t">秦皇岛市北戴河区海滨镇人民政府（本级）2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">北戴河</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd_ll/zfcgyxgg/zfcgyx/202612/t20261216_2468026.html" target="_blank" rel="noopener"><div class="t">中共卢龙县委宣传部本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">卢龙</span><span class="dt">12-16</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd/zfcgyxgg/zfcgyx/202612/t20261215_2467832.html" target="_blank" rel="noopener"><div class="t">秦皇岛市公安局交通管理支队2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-15</span><span class="arrow">›</span></div></a>
+<a class="card" href="http://www.ccgp-hebei.gov.cn/qhd/qhd/zfcgyxgg/zfcgyx/202612/t20261214_2467234.html" target="_blank" rel="noopener"><div class="t">秦皇岛市海洋和渔业局本级2026年01至12月政府采购意向</div><div class="m"><span class="tag t-intent">采购意向</span><span class="area">市本级</span><span class="dt">12-14</span><span class="arrow">›</span></div></a>
+</div>
 <div class="group g-plan"><span class="dot"></span>招标计划 · 1 条</div>
 <div class="grid">
 <a class="card" href="https://szj.hebei.gov.cn/hbggfwpt/jydt/003001/003001005/003001005004/20261218/a3195d97-b3ab-453f-ba1a-83f7966e87ea.html" target="_blank" rel="noopener"><div class="t">云璟·泰和项目施工监理招标计划</div><div class="m"><span class="tag t-plan">招标计划</span><span class="area">秦皇岛市</span><span class="dt">12-18</span><span class="arrow">›</span></div></a>
